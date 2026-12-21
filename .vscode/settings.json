@@ -4,5 +4,6 @@
     "java.project.referencedLibraries": [
         "lib/*.jar"
     ],
-    "args": "--enable-native-access=ALL-UNNAMED"
+    "args": "--enable-native-access=ALL-UNNAMED",
+    "java.format.settings.url": "eclipse-formatter.xml"
 }
