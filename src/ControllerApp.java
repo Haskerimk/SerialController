@@ -5,7 +5,7 @@ import java.util.TimerTask;
 import com.fazecast.jSerialComm.*;
 import javax.swing.*;
 
-public class JSercon {
+public class ControllerApp {
     public static String CHIP_NAME = "HC-05"; // The name of the Chip which appears when it's powered
     public static int BAUD_RATE = 9600; // The Arduino's default Serial Baud
     public static int scan_speed = 1;
