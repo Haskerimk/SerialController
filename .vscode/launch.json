@@ -4,9 +4,9 @@
 
         {
             "type": "java",
-            "name": "ControllerApp",
+            "name": "JSercon",
             "request": "launch",
-            "mainClass": "ControllerApp",
+            "mainClass": "JSercon",
             "projectName": "SerialController_f890fdb0",
             "vmArgs": "--enable-native-access=ALL-UNNAMED -XX:-PrintWarnings",
             "args": "10 HC-05 9600 1"
